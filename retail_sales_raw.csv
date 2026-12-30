@@ -1,0 +1,523 @@
+order_id,order_date,city,region,customer_segment,category,product_name,quantity,unit_price_inr,discount_pct,payment_method,shipping_days,customer_rating
+ORD-2026-1491,2026-07-02,,East,Consumer,Books & Stationery,Python Data Handbook,2,665.15,10.0,Cash on Delivery,3.0,
+ORD-2026-1031,2026-11-23,Bengaluru,South,Consumer,Books & Stationery,Hardcover Notebook Pack,1,397.52,10.0,Credit Card,2.0,4.0
+ORD-2026-1355,2026-12-04,Jaipur,North,Small Business,Home & Kitchen,Stainless Steel Flask,1,786.54,15.0,,5.0,3.5
+ORD-2026-1245,2026-01-15,Hyderabad,South,Consumer,Beauty & Personal Care,Moisturizing Cream,2,458.89,10.0,Debit Card,4.0,4.5
+ORD-2026-1319,2026-11-05,Delhi,North,Consumer,Electronics,27-inch Monitor,1,15079.14,15.0,Credit Card,2.0,4.5
+ORD-2026-1475,2026-08-01,Bengaluru,South,Small Business,Home & Kitchen,Stainless Steel Flask,2,792.22,20.0,UPI,4.0,4.0
+ORD-2026-1066,2026-10-08,Jaipur,North,Consumer,Books & Stationery,Productivity Planner,2,488.97,,UPI,3.0,4.0
+ORD-2026-1004,2026-10-12,Delhi,North,Consumer,Home & Kitchen,Ceramic Dinner Set,3,2421.4,5.0,UPI,1.0,4.5
+ORD-2026-1314,2026-01-03,Bengaluru,South,Consumer,Electronics,Smart Watch,2,5246.96,0.0,Debit Card,2.0,3.5
+ORD-2026-1116,2026-08-09,Mumbai,West,Consumer,Home & Kitchen,Stainless Steel Flask,1,820.94,0.0,Credit Card,3.0,4.0
+ORD-2026-1493,2026-11-09,Hyderabad,South,Consumer,Apparel,Formal Shirt,1,1225.9,15.0,UPI,5.0,4.0
+ORD-2026-1090,2026-04-06,Pune,West,Small Business,Apparel,Running Sneakers,1,2812.64,0.0,,,4.0
+ORD-2026-1201,2026-08-09,Mumbai,West,Corporate,Electronics,Wireless Earbuds,1,2445.67,0.0,Credit Card,2.0,4.0
+ORD-2026-1268,2026-08-25,Pune,West,Consumer,Books & Stationery,Python Data Handbook,5,671.95,0.0,,3.0,5.0
+ORD-2026-1102,2026-08-20,Delhi,North,Consumer,Beauty & Personal Care,Sunscreen SPF 50,3,568.0,0.0,UPI,3.0,4.0
+ORD-2026-1052,2026-01-03,Delhi,North,Consumer,Apparel,Running Sneakers,1,2969.36,0.0,,3.0,5.0
+ORD-2026-1241,2026-09-23,Delhi,North,Small Business,Beauty & Personal Care,Vitamin C Serum,1,732.17,5.0,Credit Card,2.0,5.0
+ORD-2026-1281,2026-05-18,Mumbai,West,Consumer,Electronics,Wireless Earbuds,2,2592.27,10.0,UPI,1.0,3.5
+ORD-2026-1337,2026-10-13,Bengaluru,South,Small Business,Electronics,USB-C Hub,1,1759.34,10.0,Credit Card,2.0,4.5
+ORD-2026-1482,2026-05-15,Pune,West,Consumer,Apparel,Running Sneakers,2,2805.92,5.0,Debit Card,6.0,4.5
+ORD-2026-1233,2026-04-04,Hyderabad,South,Consumer,Beauty & Personal Care,Sunscreen SPF 50,1,542.23,15.0,UPI,3.0,4.5
+ORD-2026-1343,2026-11-21,Jaipur,North,Consumer,Home & Kitchen,Ceramic Dinner Set,3,2620.1,10.0,UPI,,3.5
+ORD-2026-1490,2026-05-28,Chennai,South,Corporate,Home & Kitchen,Electric Kettle,1,1452.08,0.0,Debit Card,3.0,2.5
+ORD-2026-1278,2026-10-18,Delhi,North,Consumer,Electronics,Wireless Earbuds,2,2399.87,15.0,UPI,1.0,
+ORD-2026-1434,2026-11-27,Mumbai,West,Consumer,Apparel,Cotton Kurta Set,1,1533.51,25.0,Debit Card,3.0,4.5
+ORD-2026-1257,2026-01-23,Hyderabad,South,Small Business,Electronics,Smart Watch,1,5027.79,10.0,Net Banking,4.0,3.5
+ORD-2026-1114,2026-12-08,Bengaluru,South,Consumer,Electronics,Portable SSD 1TB,1,7628.18,10.0,Debit Card,3.0,4.0
+ORD-2026-1074,2026-02-18,Mumbai,West,Corporate,Electronics,27-inch Monitor,1,14702.13,5.0,Credit Card,1.0,4.5
+ORD-2026-1214,2026-05-02,Jaipur,North,Small Business,Groceries,Roasted Almonds 500g,4,545.4,10.0,Net Banking,3.0,
+ORD-2026-1223,2026-10-19,Mumbai,West,Corporate,Apparel,Cotton Kurta Set,1,1522.3,5.0,Net Banking,3.0,4.0
+ORD-2026-1425,2026-11-09,Mumbai,West,Consumer,Home & Kitchen,Ceramic Dinner Set,2,2585.51,5.0,UPI,2.0,3.5
+ORD-2026-1024,2026-03-24,Kolkata,East,Consumer,Groceries,Roasted Almonds 500g,3,565.71,5.0,Debit Card,2.0,5.0
+ORD-2026-1279,2026-10-23,Chennai,South,Consumer,Books & Stationery,Hardcover Notebook Pack,3,382.05,15.0,Net Banking,5.0,4.0
+ORD-2026-1178,2026-09-14,Pune,West,Consumer,Apparel,Running Sneakers,2,2889.62,0.0,Debit Card,3.0,4.0
+ORD-2026-1347,2026-05-15,Kolkata,East,Consumer,Home & Kitchen,Stainless Steel Flask,1,803.18,5.0,Credit Card,3.0,3.0
+ORD-2026-1014,2026-03-10,Hyderabad,South,Consumer,Beauty & Personal Care,Vitamin C Serum,3,665.64,20.0,UPI,5.0,4.5
+ORD-2026-1359,2026-08-24,Delhi,North,Corporate,Apparel,Chino Trousers,3,1647.93,0.0,UPI,4.0,4.0
+ORD-2026-1322,2026-01-26,Delhi,North,Consumer,Books & Stationery,Productivity Planner,2,511.97,10.0,UPI,3.0,4.0
+ORD-2026-1269,2026-04-23,Delhi,North,Consumer,Groceries,Roasted Almonds 500g,4,542.48,15.0,Net Banking,3.0,4.5
+ORD-2026-1033,2026-12-19,Delhi,North,Consumer,Books & Stationery,Productivity Planner,3,506.61,20.0,Credit Card,2.0,4.0
+ORD-2026-1083,2026-05-11,Jaipur,North,Consumer,Beauty & Personal Care,Sunscreen SPF 50,2,534.25,15.0,UPI,4.0,3.5
+ORD-2026-1387,2026-07-05,Delhi,North,Consumer,Electronics,Bluetooth Speaker,1,3463.63,5.0,UPI,4.0,4.0
+ORD-2026-1246,2026-09-24,Delhi,North,Consumer,Groceries,Roasted Almonds 500g,1,558.83,0.0,Credit Card,1.0,3.5
+ORD-2026-1165,2026-03-13,Delhi,North,Corporate,Groceries,Cold-Pressed Olive Oil,3,926.21,0.0,Credit Card,2.0,4.0
+ORD-2026-1139,2026-12-15,Pune,West,Consumer,Groceries,Arabica Coffee Beans,1,571.75,25.0,Cash on Delivery,2.0,
+ORD-2026-1056,2026-03-08,Mumbai,West,Consumer,Apparel,Denim Jacket,3,2296.75,10.0,UPI,1.0,3.5
+ORD-2026-1105,2026-01-28,Delhi,North,Corporate,Groceries,Roasted Almonds 500g,2,535.09,10.0,UPI,2.0,4.0
+ORD-2026-1051,2026-12-19,Bengaluru,South,Corporate,Apparel,Chino Trousers,2,1652.95,15.0,UPI,1.0,5.0
+ORD-2026-1260,2026-02-11,Kolkata,East,Small Business,Apparel,Denim Jacket,2,2337.48,5.0,Cash on Delivery,2.0,
+ORD-2026-1026,2026-10-30,Bengaluru,South,Consumer,Apparel,Cotton Kurta Set,3,1535.88,20.0,UPI,1.0,4.0
+ORD-2026-1146,2026-06-04,Delhi,North,Consumer,Groceries,Arabica Coffee Beans,1,591.71,10.0,Credit Card,1.0,5.0
+ORD-2026-1421,2026-04-23,Delhi,North,Consumer,Electronics,Wireless Earbuds,2,2515.88,0.0,Credit Card,1.0,3.5
+ORD-2026-1303,2026-05-27,Hyderabad,South,Consumer,Books & Stationery,Python Data Handbook,5,620.73,0.0,UPI,6.0,3.5
+ORD-2026-1249,2026-11-25,Mumbai,West,Consumer,Groceries,Roasted Almonds 500g,5,543.63,5.0,Cash on Delivery,3.0,4.5
+ORD-2026-1228,2026-09-22,Chennai,South,Corporate,Home & Kitchen,Stainless Steel Flask,1,774.08,5.0,Debit Card,3.0,3.5
+ORD-2026-1169,2026-02-28,Bengaluru,South,Consumer,Beauty & Personal Care,Sunscreen SPF 50,1,543.24,10.0,Cash on Delivery,1.0,4.5
+ORD-2026-1121,2026-01-17,Hyderabad,South,Consumer,Apparel,Chino Trousers,1,1585.99,10.0,Debit Card,4.0,
+ORD-2026-1098,2026-02-05,Delhi,North,Consumer,Home & Kitchen,LED Desk Lamp,3,1286.07,5.0,UPI,4.0,4.5
+ORD-2026-1474,2026-04-14,Delhi,North,Consumer,Electronics,Portable SSD 1TB,2,7456.39,10.0,Cash on Delivery,1.0,3.5
+ORD-2026-1430,2026-10-26,Pune,West,Small Business,Apparel,Running Sneakers,2,2757.59,5.0,Credit Card,3.0,4.0
+ORD-2026-1119,2026-03-02,Bengaluru,South,Small Business,Electronics,27-inch Monitor,2,15229.29,5.0,Credit Card,3.0,5.0
+ORD-2026-1041,2026-05-16,Jaipur,North,Consumer,Groceries,Arabica Coffee Beans,5,621.71,5.0,Cash on Delivery,2.0,4.5
+ORD-2026-1385,2026-05-17,Delhi,North,Consumer,Apparel,Denim Jacket,2,2322.88,0.0,Debit Card,2.0,4.5
+ORD-2026-1254,2026-11-05,,West,Consumer,Home & Kitchen,LED Desk Lamp,2,1290.81,10.0,UPI,2.0,4.5
+ORD-2026-1448,2026-12-10,Hyderabad,South,Corporate,Apparel,Formal Shirt,2,1242.7,10.0,Net Banking,2.0,4.5
+ORD-2026-1476,2026-08-15,Bengaluru,South,Consumer,Apparel,Cotton Kurta Set,3,1522.81,10.0,UPI,3.0,4.0
+ORD-2026-1174,2026-11-07,Chennai,South,Consumer,Home & Kitchen,Stainless Steel Flask,3,821.31,10.0,UPI,2.0,3.5
+ORD-2026-1443,2026-01-30,Chennai,South,Small Business,Apparel,Cotton Kurta Set,1,1510.37,10.0,Net Banking,3.0,4.5
+ORD-2026-1444,2026-05-15,Delhi,North,Small Business,Groceries,Arabica Coffee Beans,1,575.62,5.0,Credit Card,2.0,4.0
+ORD-2026-1382,2026-11-19,Hyderabad,South,Consumer,Electronics,27-inch Monitor,2,15333.38,15.0,UPI,3.0,4.0
+ORD-2026-1377,2026-09-20,Kolkata,East,Corporate,Books & Stationery,Hardcover Notebook Pack,5,410.67,5.0,Debit Card,2.0,4.0
+ORD-2026-1189,2026-03-14,Jaipur,North,Consumer,Apparel,Chino Trousers,1,1640.47,10.0,UPI,3.0,4.0
+ORD-2026-1467,2026-05-31,Delhi,North,Corporate,Electronics,USB-C Hub,1,1632.97,0.0,UPI,3.0,3.5
+ORD-2026-1441,2026-03-16,Mumbai,West,Corporate,Electronics,USB-C Hub,1,1657.72,10.0,Credit Card,1.0,4.5
+ORD-2026-1272,2026-08-17,Mumbai,West,Consumer,Home & Kitchen,Electric Kettle,3,1442.01,5.0,UPI,1.0,3.5
+ORD-2026-1484,2026-07-21,Bengaluru,South,Consumer,Apparel,Denim Jacket,1,2215.75,10.0,UPI,3.0,5.0
+ORD-2026-1442,2026-08-09,Mumbai,West,Consumer,Apparel,Running Sneakers,1,2925.73,5.0,UPI,1.0,3.5
+ORD-2026-1331,2026-01-15,Mumbai,West,Small Business,Groceries,Arabica Coffee Beans,3,601.76,10.0,Credit Card,1.0,3.5
+ORD-2026-1361,2026-04-11,Delhi,North,Consumer,Groceries,Cold-Pressed Olive Oil,4,908.22,10.0,UPI,1.0,4.5
+ORD-2026-1356,2026-12-12,Bengaluru,South,Corporate,Home & Kitchen,Electric Kettle,2,1455.59,10.0,Net Banking,3.0,5.0
+ORD-2026-1236,2026-08-01,Kolkata,East,Consumer,Books & Stationery,Hardcover Notebook Pack,3,381.11,5.0,Cash on Delivery,4.0,4.5
+ORD-2026-1091,2026-01-01,Kolkata,East,Corporate,Home & Kitchen,Air Fryer 4L,2,5284.92,0.0,Credit Card,5.0,4.0
+ORD-2026-1320,2026-02-16,Chennai,South,Corporate,Groceries,Arabica Coffee Beans,1,623.96,10.0,Net Banking,3.0,4.5
+ORD-2026-1148,2026-08-01,Bengaluru,South,Small Business,Home & Kitchen,Electric Kettle,2,1395.91,5.0,UPI,2.0,5.0
+ORD-2026-1379,2026-10-01,Delhi,North,Consumer,Electronics,Mechanical Keyboard,1,3923.3,15.0,Credit Card,3.0,4.5
+ORD-2026-1061,2026-12-12,Kolkata,East,Corporate,Groceries,Organic Honey 500g,4,335.53,15.0,Credit Card,4.0,4.5
+ORD-2026-1219,2026-11-10,Delhi,North,Small Business,Electronics,Portable SSD 1TB,2,7546.89,15.0,UPI,2.0,5.0
+ORD-2026-1348,2026-12-04,Hyderabad,South,Consumer,Beauty & Personal Care,Hair Dryer,3,1549.71,15.0,Credit Card,4.0,4.0
+ORD-2026-1388,2026-07-12,Chennai,South,Corporate,Home & Kitchen,Air Fryer 4L,3,5759.9,0.0,Net Banking,5.0,4.5
+ORD-2026-1218,2026-07-15,Delhi,North,Small Business,Books & Stationery,Acrylic Sketch Set,5,627.01,15.0,UPI,2.0,5.0
+ORD-2026-1156,2026-04-17,Chennai,South,Consumer,Beauty & Personal Care,Hair Dryer,3,1554.04,20.0,Credit Card,5.0,4.0
+ORD-2026-1478,2026-12-21,Hyderabad,South,Small Business,Groceries,Arabica Coffee Beans,5,588.15,15.0,UPI,4.0,4.5
+ORD-2026-1459,2026-11-26,Bengaluru,South,Corporate,Electronics,Mechanical Keyboard,1,3786.45,25.0,Credit Card,1.0,3.5
+ORD-2026-1110,2026-09-11,Delhi,North,Corporate,Groceries,Cold-Pressed Olive Oil,3,869.13,0.0,Credit Card,3.0,5.0
+ORD-2026-1465,2026-07-07,Jaipur,North,Consumer,Electronics,Portable SSD 1TB,3,7436.56,15.0,Cash on Delivery,2.0,5.0
+ORD-2026-1376,2026-03-05,Delhi,North,Consumer,Apparel,Denim Jacket,3,2197.48,10.0,UPI,,4.5
+ORD-2026-1432,2026-06-18,Hyderabad,South,Consumer,Electronics,27-inch Monitor,2,14551.36,,UPI,4.0,4.0
+ORD-2026-1243,2026-02-02,Hyderabad,South,Corporate,Books & Stationery,Hardcover Notebook Pack,4,407.71,10.0,Credit Card,4.0,4.0
+ORD-2026-1213,2026-06-11,Mumbai,West,Consumer,Electronics,Wireless Earbuds,1,2563.14,20.0,Cash on Delivery,2.0,4.0
+ORD-2026-1264,2026-07-20,Jaipur,North,Consumer,Beauty & Personal Care,Vitamin C Serum,1,717.17,10.0,Cash on Delivery,3.0,4.5
+ORD-2026-1317,2026-03-17,Hyderabad,South,Small Business,Beauty & Personal Care,Moisturizing Cream,1,458.46,20.0,Debit Card,2.0,4.5
+ORD-2026-1031,2026-11-23,Bengaluru,South,Consumer,Books & Stationery,Hardcover Notebook Pack,1,397.52,10.0,Credit Card,2.0,4.0
+ORD-2026-1023,2026-05-05,Pune,West,Small Business,Apparel,Denim Jacket,2,2396.66,0.0,Credit Card,4.0,3.5
+ORD-2026-1446,2026-11-22,Bengaluru,South,Consumer,Groceries,Roasted Almonds 500g,3,531.15,10.0,UPI,3.0,3.0
+ORD-2026-1032,2026-08-06,Delhi,North,Consumer,Apparel,Denim Jacket,2,2259.34,5.0,Credit Card,2.0,5.0
+ORD-2026-1398,2026-10-12,Bengaluru,South,Consumer,Apparel,Denim Jacket,1,2269.59,5.0,UPI,2.0,
+ORD-2026-1021,2026-11-10,Bengaluru,South,Consumer,Electronics,Bluetooth Speaker,3,3209.81,5.0,Credit Card,1.0,4.0
+ORD-2026-1166,2026-12-12,Delhi,North,Small Business,Apparel,Denim Jacket,2,2192.12,10.0,Debit Card,3.0,5.0
+ORD-2026-1053,2026-03-08,Mumbai,West,Consumer,Groceries,Cold-Pressed Olive Oil,4,943.54,10.0,UPI,3.0,3.5
+ORD-2026-1395,2026-05-04,Kolkata,East,Small Business,Beauty & Personal Care,Hair Dryer,2,1434.38,10.0,Net Banking,6.0,
+ORD-2026-1160,2026-11-01,Delhi,North,Consumer,Books & Stationery,Python Data Handbook,4,633.73,25.0,UPI,3.0,3.5
+ORD-2026-1358,2026-04-22,Mumbai,West,Corporate,Books & Stationery,Productivity Planner,4,494.09,10.0,Net Banking,3.0,4.5
+ORD-2026-1180,2026-12-03,Hyderabad,South,Consumer,Home & Kitchen,Electric Kettle,1,1416.05,15.0,Credit Card,2.0,3.5
+ORD-2026-1271,2026-12-07,Mumbai,West,Corporate,Groceries,Organic Honey 500g,2,340.18,10.0,,3.0,4.0
+ORD-2026-1057,2026-11-26,Hyderabad,South,Corporate,Books & Stationery,Productivity Planner,4,476.95,10.0,Credit Card,3.0,4.5
+ORD-2026-1222,2026-02-17,Kolkata,East,Consumer,Apparel,Cotton Kurta Set,3,1491.87,5.0,UPI,5.0,4.0
+ORD-2026-1003,2026-10-22,Kolkata,East,Small Business,Books & Stationery,Python Data Handbook,2,629.18,15.0,UPI,3.0,4.5
+ORD-2026-1492,2026-05-18,,South,Consumer,Electronics,Mechanical Keyboard,3,3893.14,10.0,UPI,3.0,4.5
+ORD-2026-1059,2026-02-01,Chennai,South,Corporate,Electronics,Portable SSD 1TB,1,7378.16,0.0,UPI,6.0,4.0
+ORD-2026-1378,2026-12-15,Jaipur,North,Small Business,Apparel,Denim Jacket,1,2304.7,25.0,Net Banking,2.0,3.5
+ORD-2026-1480,2026-04-13,Bengaluru,South,Corporate,Books & Stationery,Hardcover Notebook Pack,1,395.35,10.0,Credit Card,2.0,4.5
+ORD-2026-1381,2026-11-29,Mumbai,West,Consumer,Electronics,Bluetooth Speaker,2,3276.2,10.0,UPI,2.0,4.5
+ORD-2026-1447,2026-04-03,Delhi,North,Corporate,Electronics,Smart Watch,3,4996.83,10.0,Credit Card,1.0,5.0
+ORD-2026-1417,2026-07-28,Pune,West,Small Business,Apparel,Denim Jacket,3,2365.45,10.0,Debit Card,6.0,4.0
+ORD-2026-1240,2026-04-12,Mumbai,West,Consumer,Beauty & Personal Care,Vitamin C Serum,1,719.43,10.0,Cash on Delivery,3.0,3.0
+ORD-2026-1075,2026-11-05,Bengaluru,South,Consumer,Apparel,Denim Jacket,1,2283.21,20.0,Cash on Delivery,2.0,5.0
+ORD-2026-1419,2026-08-08,Pune,West,Consumer,Books & Stationery,Productivity Planner,1,488.01,5.0,UPI,5.0,3.5
+ORD-2026-1341,2026-04-27,Mumbai,West,Corporate,Electronics,Wireless Earbuds,2,2501.79,0.0,Credit Card,1.0,3.5
+ORD-2026-1133,2026-06-27,Bengaluru,South,Consumer,Apparel,Cotton Kurta Set,3,1448.12,10.0,UPI,2.0,5.0
+ORD-2026-1436,2026-10-23,Hyderabad,South,Corporate,Groceries,Cold-Pressed Olive Oil,2,921.0,5.0,Credit Card,4.0,4.0
+ORD-2026-1244,2026-09-06,Bengaluru,South,Corporate,Groceries,Cold-Pressed Olive Oil,4,868.47,0.0,Credit Card,2.0,3.5
+ORD-2026-1081,2026-12-04,Mumbai,West,Consumer,Beauty & Personal Care,Moisturizing Cream,2,434.32,15.0,Net Banking,1.0,
+ORD-2026-1259,2026-06-07,Bengaluru,South,Consumer,Books & Stationery,Acrylic Sketch Set,1,622.55,10.0,UPI,2.0,4.0
+ORD-2026-1027,2026-03-06,Delhi,North,Consumer,Groceries,Cold-Pressed Olive Oil,5,868.93,5.0,UPI,1.0,
+ORD-2026-1486,2026-11-09,Jaipur,North,Corporate,Electronics,Wireless Earbuds,1,2447.36,10.0,Credit Card,4.0,4.5
+ORD-2026-1440,2026-11-21,Pune,West,Consumer,Apparel,Running Sneakers,3,2889.82,15.0,Cash on Delivery,3.0,4.5
+ORD-2026-1365,2026-11-23,Delhi,North,Consumer,Electronics,Smart Watch,1,4907.85,5.0,UPI,2.0,4.0
+ORD-2026-1163,2026-06-11,Bengaluru,South,Consumer,Electronics,Portable SSD 1TB,2,7431.55,5.0,Cash on Delivery,2.0,4.0
+ORD-2026-1306,2026-03-27,Delhi,North,Consumer,Home & Kitchen,Air Fryer 4L,1,5358.49,15.0,UPI,2.0,4.0
+ORD-2026-1109,2026-12-01,Jaipur,North,Corporate,Home & Kitchen,Stainless Steel Flask,3,795.52,10.0,Debit Card,3.0,4.5
+ORD-2026-1015,2026-08-21,Chennai,South,Consumer,Home & Kitchen,Air Fryer 4L,2,5370.86,5.0,Credit Card,3.0,4.0
+ORD-2026-1147,2026-10-06,Bengaluru,South,Consumer,Books & Stationery,Hardcover Notebook Pack,4,385.79,25.0,UPI,1.0,3.5
+ORD-2026-1115,2026-07-13,Pune,West,Corporate,Home & Kitchen,Air Fryer 4L,1,5715.13,0.0,Net Banking,2.0,4.0
+ORD-2026-1404,2026-11-27,Pune,West,Consumer,Groceries,Arabica Coffee Beans,3,597.84,10.0,UPI,3.0,5.0
+ORD-2026-1155,2026-07-11,Delhi,North,Corporate,Apparel,Running Sneakers,2,2833.14,0.0,Credit Card,2.0,3.0
+ORD-2026-1060,2026-05-05,Mumbai,West,Consumer,Beauty & Personal Care,Sunscreen SPF 50,2,556.34,20.0,Credit Card,2.0,4.0
+ORD-2026-1498,2026-05-25,Delhi,North,Consumer,Beauty & Personal Care,Sunscreen SPF 50,1,531.96,15.0,UPI,1.0,3.5
+ORD-2026-1099,2026-10-12,Mumbai,West,Small Business,Apparel,Denim Jacket,2,2195.57,10.0,Net Banking,2.0,4.5
+ORD-2026-1284,2026-10-16,Bengaluru,South,Consumer,Books & Stationery,Python Data Handbook,2,644.65,10.0,UPI,1.0,4.5
+ORD-2026-1221,2026-10-16,Mumbai,West,Consumer,Groceries,Organic Honey 500g,3,347.44,20.0,UPI,4.0,4.5
+ORD-2026-1042,2026-02-20,Mumbai,West,Consumer,Electronics,Portable SSD 1TB,3,7706.55,0.0,Cash on Delivery,3.0,4.0
+ORD-2026-1466,2026-03-09,Chennai,South,Consumer,Electronics,USB-C Hub,2,1712.47,5.0,Debit Card,3.0,4.5
+ORD-2026-1456,2026-10-21,Delhi,North,Consumer,Books & Stationery,Hardcover Notebook Pack,5,385.45,,Debit Card,1.0,4.0
+ORD-2026-1238,2026-11-07,Mumbai,West,Corporate,Books & Stationery,Acrylic Sketch Set,4,583.28,10.0,UPI,1.0,4.5
+ORD-2026-1080,2026-05-26,Mumbai,West,Consumer,Electronics,Mechanical Keyboard,1,3768.57,10.0,Debit Card,3.0,5.0
+ORD-2026-1029,2026-01-16,Delhi,North,Consumer,Home & Kitchen,Ceramic Dinner Set,1,2478.07,0.0,UPI,2.0,3.5
+ORD-2026-1366,2026-01-07,Chennai,South,Small Business,Beauty & Personal Care,Hair Dryer,1,1460.1,5.0,UPI,2.0,4.0
+ORD-2026-1439,2026-09-17,Jaipur,North,Consumer,Beauty & Personal Care,Vitamin C Serum,1,689.17,5.0,UPI,5.0,4.0
+ORD-2026-1203,2026-11-01,Bengaluru,South,Consumer,Electronics,Smart Watch,1,5006.57,10.0,UPI,1.0,4.5
+ORD-2026-1497,2026-05-22,Hyderabad,South,Consumer,Home & Kitchen,LED Desk Lamp,3,1261.11,15.0,Cash on Delivery,6.0,3.0
+ORD-2026-1460,2026-06-14,Chennai,South,Small Business,Beauty & Personal Care,Vitamin C Serum,2,712.97,5.0,Net Banking,3.0,4.5
+ORD-2026-1297,2026-05-26,Hyderabad,South,Consumer,Home & Kitchen,LED Desk Lamp,1,1318.59,0.0,Cash on Delivery,4.0,3.5
+ORD-2026-1058,2026-08-17,Jaipur,North,Consumer,Groceries,Organic Honey 500g,4,352.04,15.0,UPI,4.0,4.0
+ORD-2026-1407,2026-03-24,Hyderabad,South,Consumer,Electronics,Portable SSD 1TB,1,7145.85,5.0,Credit Card,4.0,3.5
+ORD-2026-1063,2026-12-19,Kolkata,East,Consumer,Books & Stationery,Productivity Planner,3,478.28,15.0,Debit Card,6.0,4.5
+ORD-2026-1415,2026-07-31,Bengaluru,South,Consumer,Home & Kitchen,Air Fryer 4L,1,5543.47,0.0,Cash on Delivery,1.0,4.0
+ORD-2026-1112,2026-12-14,Mumbai,West,Corporate,Apparel,Cotton Kurta Set,1,1556.69,15.0,UPI,3.0,4.5
+ORD-2026-1085,2026-08-14,Mumbai,West,Small Business,Apparel,Cotton Kurta Set,2,1526.37,0.0,Net Banking,1.0,5.0
+ORD-2026-1407,2026-03-24,Hyderabad,South,Consumer,Electronics,Portable SSD 1TB,1,7145.85,5.0,Credit Card,4.0,3.5
+ORD-2026-1302,2026-12-06,Delhi,North,Consumer,Apparel,Cotton Kurta Set,1,1535.33,15.0,Credit Card,2.0,4.5
+ORD-2026-1409,2026-03-15,Jaipur,North,Small Business,Electronics,Smart Watch,1,4858.66,5.0,Credit Card,4.0,5.0
+ORD-2026-1217,2026-12-21,Delhi,North,Consumer,Apparel,Formal Shirt,2,1169.91,15.0,UPI,2.0,4.0
+ORD-2026-1130,2026-06-03,Mumbai,West,Consumer,Books & Stationery,Productivity Planner,2,493.47,0.0,Credit Card,3.0,4.0
+ORD-2026-1085,2026-08-14,Mumbai,West,Small Business,Apparel,Cotton Kurta Set,2,1526.37,0.0,Net Banking,1.0,5.0
+ORD-2026-1097,2026-03-12,Kolkata,East,Consumer,Groceries,Roasted Almonds 500g,1,530.53,10.0,UPI,3.0,5.0
+ORD-2026-1229,2026-11-22,Delhi,North,Consumer,Groceries,Cold-Pressed Olive Oil,4,917.72,15.0,UPI,2.0,4.0
+ORD-2026-1451,2026-05-24,Bengaluru,South,Small Business,Electronics,USB-C Hub,2,1633.46,5.0,Credit Card,2.0,4.0
+ORD-2026-1495,2026-04-27,Delhi,North,Consumer,Books & Stationery,Acrylic Sketch Set,5,583.6,5.0,Debit Card,1.0,4.5
+ORD-2026-1142,2026-03-29,Hyderabad,South,Consumer,Groceries,Organic Honey 500g,4,365.47,10.0,UPI,4.0,4.0
+ORD-2026-1479,2026-01-24,Kolkata,East,Consumer,Electronics,Wireless Earbuds,1,2420.91,5.0,Cash on Delivery,5.0,3.5
+ORD-2026-1237,2026-05-26,Bengaluru,South,Consumer,Home & Kitchen,Air Fryer 4L,2,5403.81,5.0,UPI,2.0,4.5
+ORD-2026-1250,2026-09-20,Jaipur,North,Consumer,Electronics,Wireless Earbuds,1,2544.74,20.0,Debit Card,3.0,4.0
+ORD-2026-1188,2026-05-02,Hyderabad,South,Consumer,Home & Kitchen,Electric Kettle,1,1418.12,5.0,Debit Card,3.0,4.0
+ORD-2026-1325,2026-11-19,Bengaluru,South,Small Business,Home & Kitchen,Stainless Steel Flask,3,780.7,15.0,UPI,3.0,3.5
+ORD-2026-1369,2026-06-21,Hyderabad,South,Consumer,Home & Kitchen,Stainless Steel Flask,1,819.13,5.0,UPI,2.0,4.0
+ORD-2026-1265,2026-10-29,Pune,West,Small Business,Groceries,Organic Honey 500g,4,346.21,20.0,Cash on Delivery,4.0,4.5
+ORD-2026-1205,2026-07-30,Mumbai,West,Consumer,Groceries,Cold-Pressed Olive Oil,3,855.51,5.0,Cash on Delivery,2.0,3.5
+ORD-2026-1082,2026-12-13,Mumbai,West,Small Business,Groceries,Arabica Coffee Beans,3,601.17,15.0,Credit Card,1.0,3.5
+ORD-2026-1194,2026-08-20,Delhi,North,Consumer,Apparel,Cotton Kurta Set,2,1492.24,5.0,UPI,3.0,4.0
+ORD-2026-1309,2026-07-24,Chennai,South,Small Business,Groceries,Arabica Coffee Beans,3,619.98,20.0,Credit Card,2.0,4.0
+ORD-2026-1360,2026-07-22,Mumbai,West,Consumer,Apparel,Chino Trousers,1,1668.64,0.0,UPI,1.0,3.5
+ORD-2026-1371,2026-10-23,Pune,West,Small Business,Books & Stationery,Python Data Handbook,5,671.86,20.0,Cash on Delivery,5.0,4.5
+ORD-2026-1462,2026-08-09,Chennai,South,Corporate,Groceries,Arabica Coffee Beans,2,575.6,10.0,Net Banking,3.0,4.5
+ORD-2026-1282,2026-05-24,Bengaluru,South,Small Business,Apparel,Chino Trousers,2,1627.65,0.0,Net Banking,4.0,
+ORD-2026-1262,2026-04-12,Jaipur,North,Small Business,Groceries,Arabica Coffee Beans,5,626.53,0.0,Net Banking,4.0,4.0
+ORD-2026-1307,2026-03-05,Bengaluru,South,Consumer,Groceries,Cold-Pressed Olive Oil,4,927.39,10.0,Cash on Delivery,4.0,4.0
+ORD-2026-1054,2026-06-28,Mumbai,West,Consumer,Home & Kitchen,Air Fryer 4L,2,5314.1,0.0,Cash on Delivery,4.0,3.5
+ORD-2026-1172,2026-05-08,Delhi,North,Consumer,Beauty & Personal Care,Sunscreen SPF 50,3,567.09,0.0,UPI,3.0,4.0
+ORD-2026-1485,2026-10-03,Mumbai,West,Consumer,Groceries,Cold-Pressed Olive Oil,5,895.68,15.0,UPI,2.0,4.5
+ORD-2026-1140,2026-11-29,Bengaluru,South,Small Business,Home & Kitchen,Electric Kettle,1,1384.62,10.0,UPI,4.0,4.5
+ORD-2026-1386,2026-02-01,Mumbai,West,Corporate,Apparel,Running Sneakers,2,3029.24,5.0,Credit Card,2.0,3.0
+ORD-2026-1294,2026-05-23,Delhi,North,Consumer,Groceries,Arabica Coffee Beans,1,582.38,15.0,UPI,2.0,4.5
+ORD-2026-1067,2026-03-22,Delhi,North,Corporate,Books & Stationery,Hardcover Notebook Pack,1,418.9,,Credit Card,1.0,4.5
+ORD-2026-1477,2026-06-20,Bengaluru,South,Consumer,Electronics,Smart Watch,1,4964.31,0.0,UPI,3.0,4.0
+ORD-2026-1275,2026-04-24,Bengaluru,South,Consumer,Apparel,Denim Jacket,1,2350.5,15.0,UPI,3.0,4.0
+ORD-2026-1304,2026-09-28,Mumbai,West,Corporate,Apparel,Formal Shirt,1,1249.87,10.0,Credit Card,3.0,3.5
+ORD-2026-1450,2026-11-14,Bengaluru,South,Consumer,Home & Kitchen,Ceramic Dinner Set,1,2406.7,10.0,UPI,1.0,4.5
+ORD-2026-1461,2026-12-04,Delhi,North,Corporate,Home & Kitchen,Ceramic Dinner Set,3,2454.8,10.0,UPI,2.0,4.0
+ORD-2026-1100,2026-11-25,Chennai,South,Consumer,Beauty & Personal Care,Hair Dryer,1,1424.4,25.0,UPI,2.0,4.5
+ORD-2026-1293,2026-10-13,Bengaluru,South,Corporate,Beauty & Personal Care,Sunscreen SPF 50,2,532.95,15.0,Net Banking,3.0,3.5
+ORD-2026-1149,2026-09-19,Kolkata,East,Consumer,Groceries,Organic Honey 500g,1,348.15,0.0,Debit Card,4.0,4.0
+ORD-2026-1016,2026-11-01,Mumbai,West,Consumer,Electronics,Wireless Earbuds,3,2542.04,10.0,Credit Card,3.0,4.5
+ORD-2026-1164,2026-12-04,Bengaluru,South,Small Business,Apparel,Cotton Kurta Set,2,1533.45,20.0,UPI,2.0,3.5
+ORD-2026-1354,2026-09-25,Delhi,North,Small Business,Home & Kitchen,Air Fryer 4L,1,5711.2,0.0,Credit Card,2.0,4.5
+ORD-2026-1047,2026-12-12,Hyderabad,South,Corporate,Beauty & Personal Care,Moisturizing Cream,1,468.78,5.0,Credit Card,3.0,5.0
+ORD-2026-1087,2026-11-29,Mumbai,West,Small Business,Groceries,Organic Honey 500g,3,359.4,5.0,UPI,3.0,4.0
+ORD-2026-1038,2026-10-20,Bengaluru,South,Consumer,Electronics,Smart Watch,1,4822.93,25.0,,2.0,5.0
+ORD-2026-1437,2026-07-02,Mumbai,West,Consumer,Electronics,Smart Watch,1,5044.26,0.0,Debit Card,1.0,
+ORD-2026-1383,2026-09-19,Hyderabad,South,Consumer,Home & Kitchen,Ceramic Dinner Set,2,2446.6,,Credit Card,2.0,4.0
+ORD-2026-1396,2026-06-11,Mumbai,West,Corporate,Apparel,Running Sneakers,1,2854.03,0.0,Credit Card,1.0,3.5
+ORD-2026-1207,2026-08-31,Delhi,North,Consumer,Books & Stationery,Acrylic Sketch Set,5,595.9,0.0,Cash on Delivery,2.0,4.0
+ORD-2026-1405,2026-10-14,Pune,West,Consumer,Home & Kitchen,Ceramic Dinner Set,3,2581.02,20.0,UPI,6.0,3.5
+ORD-2026-1428,2026-10-30,Delhi,North,Consumer,Electronics,Mechanical Keyboard,1,4053.64,10.0,,1.0,5.0
+ORD-2026-1173,2026-08-15,Delhi,North,Small Business,Electronics,USB-C Hub,1,1681.4,20.0,UPI,3.0,
+ORD-2026-1074,2026-02-18,Mumbai,West,Corporate,Electronics,27-inch Monitor,1,14702.13,5.0,Credit Card,1.0,4.5
+ORD-2026-1290,2026-12-09,Hyderabad,South,Consumer,Apparel,Chino Trousers,1,1667.96,,Net Banking,3.0,4.0
+ORD-2026-1105,2026-01-28,Delhi,North,Corporate,Groceries,Roasted Almonds 500g,2,535.09,10.0,UPI,2.0,4.0
+ORD-2026-1247,2026-11-12,Hyderabad,South,Consumer,Home & Kitchen,LED Desk Lamp,2,1346.3,15.0,UPI,3.0,4.0
+ORD-2026-1418,2026-12-05,Mumbai,West,Corporate,Home & Kitchen,Electric Kettle,3,1457.59,20.0,UPI,1.0,4.0
+ORD-2026-1017,2026-02-18,Delhi,North,Consumer,Home & Kitchen,Stainless Steel Flask,3,788.69,15.0,Debit Card,2.0,5.0
+ORD-2026-1328,2026-08-05,Mumbai,West,Corporate,Electronics,Wireless Earbuds,1,2442.93,0.0,UPI,2.0,4.0
+ORD-2026-1092,2026-12-03,Kolkata,East,Small Business,Electronics,Bluetooth Speaker,3,3179.51,10.0,Credit Card,,3.5
+ORD-2026-1089,2026-12-12,Delhi,North,Consumer,Apparel,Formal Shirt,2,1154.77,10.0,Credit Card,2.0,4.5
+ORD-2026-1389,2026-04-16,Pune,West,Consumer,Home & Kitchen,LED Desk Lamp,1,1354.16,10.0,UPI,3.0,4.5
+ORD-2026-1141,2026-03-16,Kolkata,East,Consumer,Groceries,Cold-Pressed Olive Oil,2,917.69,15.0,Net Banking,5.0,3.0
+ORD-2026-1195,2026-04-19,Mumbai,West,Small Business,Groceries,Organic Honey 500g,5,331.97,,Net Banking,4.0,4.0
+ORD-2026-1206,2026-12-07,Mumbai,West,Consumer,Groceries,Cold-Pressed Olive Oil,3,877.95,15.0,UPI,2.0,4.5
+ORD-2026-1103,2026-10-06,Kolkata,East,Consumer,Books & Stationery,Productivity Planner,2,494.17,15.0,Debit Card,4.0,4.5
+ORD-2026-1239,2026-12-06,Pune,West,Consumer,Beauty & Personal Care,Vitamin C Serum,1,716.9,10.0,UPI,4.0,3.5
+ORD-2026-1274,2026-03-02,Pune,West,Consumer,Electronics,Portable SSD 1TB,2,7757.27,0.0,Debit Card,3.0,4.0
+ORD-2026-1175,2026-10-04,Pune,West,Consumer,Home & Kitchen,Ceramic Dinner Set,2,2486.39,,UPI,5.0,3.5
+ORD-2026-1171,2026-08-03,Mumbai,West,Consumer,Groceries,Roasted Almonds 500g,5,537.14,10.0,UPI,4.0,
+ORD-2026-1295,2026-05-17,Kolkata,East,Small Business,Electronics,Bluetooth Speaker,2,3390.28,0.0,Net Banking,4.0,3.5
+ORD-2026-1158,2026-02-20,Jaipur,North,Small Business,Groceries,Organic Honey 500g,2,362.01,15.0,Credit Card,3.0,4.5
+ORD-2026-1323,2026-04-09,Bengaluru,South,Consumer,Electronics,27-inch Monitor,2,15026.45,0.0,UPI,1.0,4.5
+ORD-2026-1071,2026-03-11,Delhi,North,Consumer,Books & Stationery,Productivity Planner,5,513.16,5.0,UPI,4.0,4.0
+ORD-2026-1134,2026-12-18,Mumbai,West,Consumer,Groceries,Arabica Coffee Beans,5,591.48,5.0,Debit Card,2.0,4.0
+ORD-2026-1296,2026-03-17,Delhi,North,Small Business,Books & Stationery,Productivity Planner,1,522.44,0.0,Credit Card,2.0,3.5
+ORD-2026-1311,2026-10-14,Chennai,South,Consumer,Apparel,Running Sneakers,1,2960.22,15.0,UPI,4.0,3.5
+ORD-2026-1104,2026-07-06,Delhi,North,Consumer,Home & Kitchen,Electric Kettle,2,1346.65,0.0,Credit Card,3.0,4.5
+ORD-2026-1391,2026-11-05,Bengaluru,South,Small Business,Apparel,Formal Shirt,2,1186.52,10.0,Credit Card,2.0,4.5
+ORD-2026-1019,2026-12-05,Bengaluru,South,Consumer,Books & Stationery,Python Data Handbook,5,659.49,10.0,UPI,3.0,4.5
+ORD-2026-1151,2026-11-12,Pune,West,Consumer,Electronics,Smart Watch,2,5121.58,5.0,UPI,4.0,3.0
+ORD-2026-1351,2026-11-19,Delhi,North,Small Business,Beauty & Personal Care,Moisturizing Cream,3,470.91,25.0,Net Banking,3.0,3.5
+ORD-2026-1285,2026-04-18,Jaipur,North,Consumer,Apparel,Chino Trousers,1,1588.02,15.0,UPI,5.0,3.5
+ORD-2026-1364,2026-08-21,Mumbai,West,Corporate,Electronics,Wireless Earbuds,1,2387.0,10.0,Credit Card,2.0,5.0
+ORD-2026-1363,2026-03-07,Kolkata,East,Consumer,Apparel,Denim Jacket,1,2319.47,0.0,Debit Card,3.0,4.5
+ORD-2026-1481,2026-10-27,Kolkata,East,Consumer,Electronics,27-inch Monitor,2,14603.59,15.0,Credit Card,4.0,3.0
+ORD-2026-1035,2026-03-30,Jaipur,North,Consumer,Books & Stationery,Python Data Handbook,5,668.15,20.0,UPI,4.0,3.5
+ORD-2026-1182,2026-10-30,Bengaluru,South,Consumer,Groceries,Organic Honey 500g,3,348.71,,Credit Card,3.0,5.0
+ORD-2026-1185,2026-05-13,Bengaluru,South,Corporate,Apparel,Cotton Kurta Set,2,1559.83,5.0,Cash on Delivery,3.0,3.0
+ORD-2026-1208,2026-12-05,Delhi,North,Consumer,Apparel,Denim Jacket,1,2230.07,15.0,UPI,3.0,4.5
+ORD-2026-1095,2026-03-21,Bengaluru,South,Consumer,Beauty & Personal Care,Sunscreen SPF 50,2,568.29,15.0,UPI,2.0,5.0
+ORD-2026-1389,2026-04-16,Pune,West,Consumer,Home & Kitchen,LED Desk Lamp,1,1354.16,10.0,UPI,3.0,4.5
+ORD-2026-1156,2026-04-17,Chennai,South,Consumer,Beauty & Personal Care,Hair Dryer,3,1554.04,20.0,Credit Card,5.0,4.0
+ORD-2026-1123,2026-03-27,Bengaluru,South,Consumer,Groceries,Roasted Almonds 500g,5,524.82,0.0,Credit Card,1.0,3.5
+ORD-2026-1473,2026-12-03,Delhi,North,Small Business,Books & Stationery,Acrylic Sketch Set,2,609.89,5.0,UPI,2.0,4.5
+ORD-2026-1079,2026-07-31,Kolkata,East,Consumer,Books & Stationery,Hardcover Notebook Pack,4,391.75,10.0,Credit Card,3.0,4.5
+ORD-2026-1062,2026-12-03,Delhi,North,Corporate,Books & Stationery,Acrylic Sketch Set,5,589.8,5.0,UPI,,4.0
+ORD-2026-1491,2026-07-02,,East,Consumer,Books & Stationery,Python Data Handbook,2,665.15,10.0,Cash on Delivery,3.0,
+ORD-2026-1126,2026-03-07,Pune,West,Corporate,Home & Kitchen,Electric Kettle,3,1468.49,0.0,Credit Card,3.0,4.0
+ORD-2026-1329,2026-07-02,Bengaluru,South,Consumer,Books & Stationery,Hardcover Notebook Pack,1,402.15,5.0,UPI,4.0,4.0
+ORD-2026-1327,2026-10-11,Mumbai,West,Small Business,Beauty & Personal Care,Vitamin C Serum,3,708.9,15.0,Debit Card,3.0,5.0
+ORD-2026-1010,2026-03-16,Bengaluru,South,Consumer,Apparel,Chino Trousers,3,1619.83,5.0,UPI,1.0,3.5
+ORD-2026-1500,2026-10-20,Mumbai,West,Consumer,Books & Stationery,Python Data Handbook,1,658.79,15.0,UPI,1.0,4.5
+ORD-2026-1338,2026-12-12,Kolkata,East,Consumer,Groceries,Roasted Almonds 500g,3,572.19,,UPI,4.0,4.0
+ORD-2026-1431,2026-09-01,Jaipur,North,Consumer,Books & Stationery,Python Data Handbook,3,616.75,10.0,Cash on Delivery,5.0,5.0
+ORD-2026-1025,2026-11-08,Delhi,North,Consumer,Beauty & Personal Care,Hair Dryer,3,1554.12,15.0,UPI,2.0,5.0
+ORD-2026-1342,2026-11-22,Jaipur,North,Small Business,Apparel,Formal Shirt,1,1218.06,10.0,UPI,4.0,3.5
+ORD-2026-1368,2026-01-02,Mumbai,West,Consumer,Home & Kitchen,Ceramic Dinner Set,3,2420.15,0.0,UPI,,5.0
+ORD-2026-1317,2026-03-17,Hyderabad,South,Small Business,Beauty & Personal Care,Moisturizing Cream,1,458.46,20.0,Debit Card,2.0,4.5
+ORD-2026-1127,2026-09-28,Mumbai,West,Small Business,Home & Kitchen,Ceramic Dinner Set,3,2497.42,20.0,Credit Card,2.0,4.0
+ORD-2026-1470,2026-07-24,Bengaluru,South,Consumer,Apparel,Formal Shirt,2,1149.42,5.0,UPI,2.0,4.5
+ORD-2026-1372,2026-08-06,Bengaluru,South,Small Business,Home & Kitchen,Ceramic Dinner Set,2,2578.9,10.0,Net Banking,1.0,5.0
+ORD-2026-1179,2026-04-24,Delhi,North,Corporate,Books & Stationery,Acrylic Sketch Set,5,573.71,10.0,Credit Card,1.0,4.0
+ORD-2026-1458,2026-02-20,Jaipur,North,Small Business,Groceries,Arabica Coffee Beans,4,609.3,10.0,Credit Card,6.0,4.0
+ORD-2026-1393,2026-12-15,Hyderabad,South,Consumer,Electronics,Bluetooth Speaker,2,3298.04,10.0,UPI,4.0,5.0
+ORD-2026-1224,2026-03-27,Bengaluru,South,Consumer,Apparel,Formal Shirt,1,1146.32,5.0,UPI,2.0,3.0
+ORD-2026-1370,2026-07-24,Delhi,North,Consumer,Beauty & Personal Care,Sunscreen SPF 50,3,524.89,0.0,UPI,3.0,4.0
+ORD-2026-1094,2026-07-04,Jaipur,North,Consumer,Groceries,Arabica Coffee Beans,4,576.28,15.0,UPI,3.0,4.0
+ORD-2026-1070,2026-04-17,Chennai,South,Consumer,Books & Stationery,Hardcover Notebook Pack,2,402.62,10.0,UPI,3.0,5.0
+ORD-2026-1037,2026-12-19,Mumbai,West,Consumer,Beauty & Personal Care,Vitamin C Serum,1,693.31,,Credit Card,2.0,4.5
+ORD-2026-1161,2026-04-29,Kolkata,East,Consumer,Home & Kitchen,Air Fryer 4L,1,5461.89,0.0,,5.0,4.0
+ORD-2026-1012,2026-07-22,Delhi,North,Consumer,Electronics,USB-C Hub,1,1759.59,10.0,Debit Card,2.0,4.5
+ORD-2026-1145,2026-04-05,Chennai,South,Consumer,Beauty & Personal Care,Sunscreen SPF 50,2,532.63,,Credit Card,5.0,4.5
+ORD-2026-1372,2026-08-06,Bengaluru,South,Small Business,Home & Kitchen,Ceramic Dinner Set,2,2578.9,10.0,Net Banking,1.0,5.0
+ORD-2026-1128,2026-03-21,Delhi,North,Consumer,Groceries,Organic Honey 500g,2,352.12,5.0,UPI,2.0,4.0
+ORD-2026-1301,2026-09-17,Mumbai,West,Corporate,Apparel,Running Sneakers,1,3011.86,10.0,Debit Card,2.0,
+ORD-2026-1010,2026-03-16,Bengaluru,South,Consumer,Apparel,Chino Trousers,3,1619.83,5.0,UPI,1.0,3.5
+ORD-2026-1423,2026-04-23,Mumbai,West,Corporate,Books & Stationery,Acrylic Sketch Set,5,573.07,0.0,Credit Card,3.0,4.0
+ORD-2026-1177,2026-03-12,Kolkata,East,Consumer,Electronics,27-inch Monitor,1,15489.85,10.0,Debit Card,4.0,4.0
+ORD-2026-1232,2026-03-04,Bengaluru,South,Small Business,Electronics,Mechanical Keyboard,2,3730.16,5.0,UPI,2.0,2.5
+ORD-2026-1211,2026-10-22,Delhi,North,Consumer,Home & Kitchen,Stainless Steel Flask,3,801.66,10.0,Credit Card,1.0,4.5
+ORD-2026-1129,2026-12-18,Bengaluru,South,Consumer,Home & Kitchen,Air Fryer 4L,3,5536.36,15.0,Credit Card,2.0,4.0
+ORD-2026-1144,2026-04-09,Delhi,North,Consumer,Groceries,Cold-Pressed Olive Oil,5,941.9,0.0,UPI,1.0,
+ORD-2026-1242,2026-04-30,Mumbai,West,Small Business,Electronics,Wireless Earbuds,2,2423.53,10.0,UPI,4.0,3.0
+ORD-2026-1008,2026-04-09,Jaipur,North,Consumer,Electronics,27-inch Monitor,1,14671.1,5.0,Credit Card,4.0,4.0
+ORD-2026-1299,2026-02-27,Mumbai,West,Consumer,Books & Stationery,Productivity Planner,3,515.06,5.0,Credit Card,2.0,3.5
+ORD-2026-1255,2026-12-10,Delhi,North,Consumer,Home & Kitchen,Ceramic Dinner Set,1,2498.82,15.0,Net Banking,2.0,5.0
+ORD-2026-1390,2026-04-13,Jaipur,North,Corporate,Home & Kitchen,Air Fryer 4L,1,5429.91,10.0,Net Banking,5.0,4.0
+ORD-2026-1353,2026-03-12,Bengaluru,South,Consumer,Electronics,Wireless Earbuds,3,2492.37,0.0,Debit Card,3.0,5.0
+ORD-2026-1009,2026-10-13,Jaipur,North,Consumer,Electronics,Wireless Earbuds,1,2396.55,15.0,UPI,3.0,4.5
+ORD-2026-1157,2026-11-11,Mumbai,West,Consumer,Home & Kitchen,Stainless Steel Flask,2,798.55,10.0,Credit Card,2.0,3.5
+ORD-2026-1028,2026-01-07,Mumbai,West,Consumer,Beauty & Personal Care,Moisturizing Cream,1,444.22,5.0,UPI,3.0,4.0
+ORD-2026-1267,2026-12-14,Hyderabad,South,Consumer,Beauty & Personal Care,Vitamin C Serum,1,695.31,10.0,UPI,4.0,4.0
+ORD-2026-1315,2026-10-05,Mumbai,West,Consumer,Beauty & Personal Care,Hair Dryer,3,1477.09,5.0,UPI,2.0,
+ORD-2026-1065,2026-01-29,Hyderabad,South,Small Business,Electronics,27-inch Monitor,1,15020.94,10.0,UPI,3.0,4.0
+ORD-2026-1256,2026-01-08,Bengaluru,South,Consumer,Beauty & Personal Care,Moisturizing Cream,1,457.01,10.0,UPI,2.0,4.0
+ORD-2026-1335,2026-09-27,Bengaluru,South,Consumer,Electronics,Bluetooth Speaker,2,3146.82,5.0,UPI,2.0,4.0
+ORD-2026-1154,2026-02-12,Jaipur,North,Corporate,Books & Stationery,Python Data Handbook,3,645.64,15.0,,3.0,4.5
+ORD-2026-1049,2026-09-19,,West,Consumer,Home & Kitchen,Electric Kettle,1,1360.61,10.0,Credit Card,3.0,4.0
+ORD-2026-1209,2026-06-13,Pune,West,Consumer,Apparel,Formal Shirt,2,1241.28,10.0,UPI,6.0,3.5
+ORD-2026-1288,2026-05-05,Bengaluru,South,Consumer,Electronics,27-inch Monitor,1,14389.39,5.0,UPI,2.0,3.5
+ORD-2026-1002,2026-06-06,Hyderabad,South,Small Business,Home & Kitchen,Air Fryer 4L,3,5349.01,10.0,UPI,5.0,4.0
+ORD-2026-1270,2026-11-17,Bengaluru,South,Small Business,Beauty & Personal Care,Sunscreen SPF 50,1,550.8,10.0,Net Banking,3.0,5.0
+ORD-2026-1266,2026-06-13,Mumbai,West,Consumer,Books & Stationery,Productivity Planner,3,493.84,5.0,UPI,2.0,3.5
+ORD-2026-1345,2026-10-09,Jaipur,North,Corporate,Home & Kitchen,Air Fryer 4L,1,5224.6,5.0,Net Banking,5.0,3.5
+ORD-2026-1352,2026-03-03,Jaipur,North,Consumer,Groceries,Organic Honey 500g,3,335.38,5.0,UPI,3.0,5.0
+ORD-2026-1096,2026-04-09,Kolkata,East,Small Business,Books & Stationery,Acrylic Sketch Set,1,600.06,5.0,Credit Card,4.0,4.0
+ORD-2026-1488,2026-09-23,Delhi,North,Small Business,Books & Stationery,Hardcover Notebook Pack,4,383.4,10.0,Credit Card,4.0,5.0
+ORD-2026-1043,2026-01-05,Hyderabad,South,Corporate,Apparel,Cotton Kurta Set,1,1551.38,0.0,Net Banking,6.0,
+ORD-2026-1334,2026-11-25,Bengaluru,South,Consumer,Books & Stationery,Productivity Planner,2,481.91,5.0,UPI,3.0,3.5
+ORD-2026-1117,2026-03-03,Jaipur,North,Consumer,Books & Stationery,Hardcover Notebook Pack,5,382.75,5.0,Debit Card,3.0,
+ORD-2026-1046,2026-10-13,Mumbai,West,Consumer,Groceries,Organic Honey 500g,1,347.55,20.0,Credit Card,2.0,4.5
+ORD-2026-1162,2026-11-26,Mumbai,West,Consumer,Groceries,Roasted Almonds 500g,2,523.67,10.0,UPI,3.0,4.0
+ORD-2026-1406,2026-11-15,Pune,West,Consumer,Beauty & Personal Care,Vitamin C Serum,3,672.35,20.0,UPI,4.0,3.5
+ORD-2026-1118,2026-08-17,Bengaluru,South,Consumer,Electronics,Portable SSD 1TB,2,7280.31,10.0,UPI,1.0,4.0
+ORD-2026-1289,2026-01-16,Mumbai,West,Consumer,Electronics,USB-C Hub,3,1780.77,10.0,Credit Card,4.0,3.5
+ORD-2026-1078,2026-09-21,Mumbai,West,Small Business,Beauty & Personal Care,Sunscreen SPF 50,3,530.48,10.0,Net Banking,2.0,4.0
+ORD-2026-1413,2026-12-15,Hyderabad,South,Consumer,Home & Kitchen,Ceramic Dinner Set,3,2501.32,5.0,UPI,5.0,3.5
+ORD-2026-1064,2026-01-02,Mumbai,West,Consumer,Beauty & Personal Care,Moisturizing Cream,2,458.58,10.0,Cash on Delivery,3.0,4.5
+ORD-2026-1339,2026-12-12,Delhi,North,Consumer,Beauty & Personal Care,Hair Dryer,2,1570.07,5.0,Debit Card,4.0,4.5
+ORD-2026-1414,2026-11-20,Bengaluru,South,Consumer,Apparel,Cotton Kurta Set,2,1495.16,10.0,UPI,3.0,4.5
+ORD-2026-1410,2026-12-10,Hyderabad,South,Consumer,Apparel,Chino Trousers,1,1664.15,5.0,Debit Card,,4.0
+ORD-2026-1231,2026-08-18,Hyderabad,South,Small Business,Groceries,Cold-Pressed Olive Oil,3,861.13,5.0,UPI,3.0,4.5
+ORD-2026-1298,2026-10-22,Pune,West,Small Business,Beauty & Personal Care,Sunscreen SPF 50,3,536.82,5.0,Debit Card,2.0,3.5
+ORD-2026-1187,2026-12-08,Bengaluru,South,Small Business,Apparel,Cotton Kurta Set,1,1489.98,25.0,Net Banking,,4.5
+ORD-2026-1454,2026-06-28,Mumbai,West,Small Business,Home & Kitchen,LED Desk Lamp,1,1280.23,0.0,Net Banking,2.0,3.5
+ORD-2026-1200,2026-05-16,Jaipur,North,Consumer,Books & Stationery,Productivity Planner,2,496.32,20.0,Credit Card,2.0,4.5
+ORD-2026-1362,2026-12-12,Delhi,North,Consumer,Books & Stationery,Acrylic Sketch Set,4,609.09,15.0,Cash on Delivery,3.0,4.0
+ORD-2026-1122,2026-05-05,Delhi,North,Consumer,Beauty & Personal Care,Vitamin C Serum,2,668.67,0.0,UPI,3.0,4.5
+ORD-2026-1494,2026-09-19,Bengaluru,South,Corporate,Beauty & Personal Care,Sunscreen SPF 50,3,564.54,10.0,Debit Card,1.0,3.5
+ORD-2026-1457,2026-09-16,Chennai,South,Consumer,Apparel,Chino Trousers,1,1654.75,,Debit Card,2.0,4.5
+ORD-2026-1308,2026-09-03,Delhi,North,Consumer,Electronics,USB-C Hub,2,1726.07,10.0,Debit Card,2.0,4.0
+ORD-2026-1195,2026-04-19,Mumbai,West,Small Business,Groceries,Organic Honey 500g,5,331.97,,Net Banking,4.0,4.0
+ORD-2026-1159,2026-09-19,Delhi,North,Consumer,Apparel,Denim Jacket,3,2223.09,0.0,UPI,4.0,4.0
+ORD-2026-1086,2026-11-30,Delhi,North,Consumer,Books & Stationery,Hardcover Notebook Pack,5,414.1,10.0,UPI,3.0,3.0
+ORD-2026-1226,2026-12-21,Mumbai,West,Consumer,Beauty & Personal Care,Vitamin C Serum,3,733.02,15.0,UPI,2.0,4.5
+ORD-2026-1263,2026-09-11,Delhi,North,Consumer,Electronics,Bluetooth Speaker,1,3297.87,15.0,Credit Card,2.0,4.0
+ORD-2026-1332,2026-02-03,Delhi,North,Consumer,Home & Kitchen,Electric Kettle,1,1428.05,15.0,Credit Card,3.0,4.5
+ORD-2026-1424,2026-10-20,Jaipur,North,Consumer,Home & Kitchen,Ceramic Dinner Set,3,2553.48,10.0,Cash on Delivery,2.0,5.0
+ORD-2026-1077,2026-01-10,Chennai,South,Consumer,Electronics,27-inch Monitor,1,14295.97,0.0,Credit Card,3.0,
+ORD-2026-1411,2026-08-10,Jaipur,North,Corporate,Home & Kitchen,LED Desk Lamp,1,1333.79,0.0,Credit Card,5.0,3.5
+ORD-2026-1395,2026-05-04,Kolkata,East,Small Business,Beauty & Personal Care,Hair Dryer,2,1434.38,10.0,Net Banking,6.0,
+ORD-2026-1088,2026-12-22,Pune,West,Small Business,Apparel,Running Sneakers,2,2846.57,15.0,Credit Card,3.0,5.0
+ORD-2026-1492,2026-05-18,,South,Consumer,Electronics,Mechanical Keyboard,3,3893.14,10.0,UPI,3.0,4.5
+ORD-2026-1183,2026-08-21,Chennai,South,Consumer,Home & Kitchen,Stainless Steel Flask,2,835.93,5.0,UPI,3.0,3.5
+ORD-2026-1106,2026-05-09,Chennai,South,Consumer,Home & Kitchen,Electric Kettle,3,1427.17,20.0,Credit Card,3.0,4.0
+ORD-2026-1422,2026-10-15,Mumbai,West,Consumer,Electronics,USB-C Hub,1,1651.16,20.0,Credit Card,1.0,4.5
+ORD-2026-1050,2026-10-20,Jaipur,North,Consumer,Home & Kitchen,Ceramic Dinner Set,1,2530.49,10.0,UPI,4.0,4.5
+ORD-2026-1402,2026-10-28,Delhi,North,Consumer,Groceries,Cold-Pressed Olive Oil,2,925.65,25.0,Credit Card,3.0,5.0
+ORD-2026-1006,2026-04-25,Jaipur,North,Corporate,Beauty & Personal Care,Sunscreen SPF 50,1,564.41,5.0,Credit Card,2.0,5.0
+ORD-2026-1018,2026-05-20,Delhi,North,Small Business,Electronics,Bluetooth Speaker,2,3148.87,5.0,Net Banking,3.0,5.0
+ORD-2026-1235,2026-11-22,Mumbai,West,Consumer,Electronics,Mechanical Keyboard,3,4036.88,10.0,Credit Card,2.0,4.0
+ORD-2026-1426,2026-05-18,Chennai,South,Consumer,Books & Stationery,Acrylic Sketch Set,5,610.13,5.0,UPI,5.0,4.0
+ORD-2026-1373,2026-10-17,Chennai,South,Consumer,Home & Kitchen,Electric Kettle,3,1352.45,25.0,UPI,4.0,4.0
+ORD-2026-1453,2026-09-21,Delhi,North,Corporate,Home & Kitchen,Stainless Steel Flask,3,799.25,0.0,Debit Card,3.0,4.5
+ORD-2026-1107,2026-05-23,Bengaluru,South,Corporate,Electronics,Mechanical Keyboard,3,3860.03,15.0,Debit Card,,5.0
+ORD-2026-1135,2026-12-17,Bengaluru,South,Consumer,Apparel,Formal Shirt,2,1153.25,20.0,Cash on Delivery,2.0,4.5
+ORD-2026-1427,2026-10-16,Bengaluru,South,Corporate,Groceries,Organic Honey 500g,5,338.93,5.0,,3.0,4.0
+ORD-2026-1227,2026-10-01,Pune,West,Small Business,Beauty & Personal Care,Sunscreen SPF 50,2,555.17,20.0,Net Banking,5.0,
+ORD-2026-1215,2026-02-26,Jaipur,North,Consumer,Beauty & Personal Care,Hair Dryer,3,1429.17,10.0,Debit Card,4.0,3.5
+ORD-2026-1191,2026-07-12,Jaipur,North,Small Business,Electronics,USB-C Hub,1,1644.39,15.0,Credit Card,3.0,5.0
+ORD-2026-1468,2026-01-11,Pune,West,Small Business,Apparel,Running Sneakers,3,2836.82,5.0,Net Banking,4.0,3.5
+ORD-2026-1321,2026-02-06,,West,Consumer,Beauty & Personal Care,Vitamin C Serum,1,719.32,10.0,UPI,3.0,4.0
+ORD-2026-1283,2026-07-08,Jaipur,North,Corporate,Apparel,Denim Jacket,1,2287.78,5.0,Net Banking,4.0,4.0
+ORD-2026-1030,2026-11-04,Chennai,South,Consumer,Books & Stationery,Productivity Planner,1,519.09,25.0,Debit Card,5.0,4.0
+ORD-2026-1170,2026-10-08,Mumbai,West,Corporate,Groceries,Arabica Coffee Beans,3,612.29,25.0,Net Banking,2.0,4.0
+ORD-2026-1181,2026-10-18,Mumbai,West,Consumer,Apparel,Formal Shirt,3,1149.45,,UPI,3.0,4.0
+ORD-2026-1101,2026-03-14,Hyderabad,South,Consumer,Groceries,Cold-Pressed Olive Oil,1,882.74,10.0,UPI,4.0,3.5
+ORD-2026-1198,2026-07-19,Pune,West,Consumer,Books & Stationery,Python Data Handbook,5,641.1,15.0,UPI,4.0,3.5
+ORD-2026-1210,2026-01-18,Mumbai,West,Consumer,Books & Stationery,Acrylic Sketch Set,3,576.88,15.0,Cash on Delivery,2.0,4.0
+ORD-2026-1136,2026-11-02,Bengaluru,South,Consumer,Beauty & Personal Care,Sunscreen SPF 50,1,530.52,15.0,UPI,2.0,4.5
+ORD-2026-1499,2026-10-16,Hyderabad,South,Consumer,Electronics,Bluetooth Speaker,1,3289.48,10.0,Credit Card,3.0,4.0
+ORD-2026-1455,2026-05-07,Pune,West,Consumer,Beauty & Personal Care,Moisturizing Cream,1,437.79,10.0,Debit Card,4.0,4.5
+ORD-2026-1199,2026-04-03,Kolkata,East,Consumer,Electronics,Portable SSD 1TB,2,7629.63,5.0,UPI,4.0,4.0
+ORD-2026-1374,2026-07-21,Mumbai,West,Small Business,Home & Kitchen,LED Desk Lamp,1,1245.76,10.0,Credit Card,3.0,4.5
+ORD-2026-1167,2026-12-14,Jaipur,North,Consumer,Electronics,27-inch Monitor,3,15550.1,10.0,Credit Card,,4.0
+ORD-2026-1408,2026-07-06,Delhi,North,Corporate,Apparel,Running Sneakers,2,2910.64,15.0,Credit Card,2.0,4.5
+ORD-2026-1137,2026-07-30,Delhi,North,Consumer,Electronics,Mechanical Keyboard,2,3838.23,0.0,Cash on Delivery,2.0,4.5
+ORD-2026-1286,2026-10-30,Pune,West,Consumer,Apparel,Cotton Kurta Set,2,1502.79,10.0,UPI,3.0,5.0
+ORD-2026-1336,2026-08-18,Pune,West,Consumer,Apparel,Running Sneakers,3,2923.68,10.0,UPI,3.0,4.0
+ORD-2026-1397,2026-03-20,Mumbai,West,Consumer,Electronics,Portable SSD 1TB,3,7181.31,0.0,UPI,1.0,3.5
+ORD-2026-1132,2026-01-30,Hyderabad,South,Consumer,Books & Stationery,Productivity Planner,4,516.57,5.0,UPI,2.0,4.5
+ORD-2026-1040,2026-09-04,Hyderabad,South,Corporate,Electronics,USB-C Hub,1,1691.24,15.0,Credit Card,4.0,4.0
+ORD-2026-1216,2026-02-22,Bengaluru,South,Consumer,Home & Kitchen,LED Desk Lamp,1,1268.5,5.0,UPI,3.0,4.5
+ORD-2026-1044,2026-10-26,Mumbai,West,Consumer,Electronics,27-inch Monitor,3,15005.8,15.0,Credit Card,3.0,4.0
+ORD-2026-1055,2026-11-25,Mumbai,West,Consumer,Apparel,Cotton Kurta Set,3,1436.05,20.0,UPI,2.0,
+ORD-2026-1409,2026-03-15,Jaipur,North,Small Business,Electronics,Smart Watch,1,4858.66,5.0,Credit Card,4.0,5.0
+ORD-2026-1300,2026-10-05,Kolkata,East,Consumer,Books & Stationery,Acrylic Sketch Set,2,604.64,10.0,Debit Card,2.0,4.0
+ORD-2026-1483,2026-05-02,Pune,West,Consumer,Books & Stationery,Hardcover Notebook Pack,4,381.99,0.0,UPI,3.0,4.0
+ORD-2026-1305,2026-07-10,Chennai,South,Consumer,Groceries,Organic Honey 500g,4,334.95,,Debit Card,4.0,4.0
+ORD-2026-1036,2026-09-06,Hyderabad,South,Consumer,Home & Kitchen,LED Desk Lamp,1,1301.94,10.0,Debit Card,4.0,3.0
+ORD-2026-1316,2026-01-25,,North,Small Business,Groceries,Cold-Pressed Olive Oil,5,866.87,10.0,Debit Card,3.0,5.0
+ORD-2026-1400,2026-03-21,Delhi,North,Small Business,Apparel,Cotton Kurta Set,3,1504.76,0.0,Credit Card,1.0,4.0
+ORD-2026-1310,2026-06-19,Mumbai,West,Small Business,Electronics,Bluetooth Speaker,1,3450.55,10.0,Debit Card,3.0,3.5
+ORD-2026-1277,2026-07-03,Jaipur,North,Small Business,Electronics,USB-C Hub,2,1749.89,15.0,UPI,5.0,3.5
+ORD-2026-1125,2026-06-11,Hyderabad,South,Consumer,Groceries,Roasted Almonds 500g,2,572.59,0.0,UPI,2.0,3.0
+ORD-2026-1143,2026-06-06,Mumbai,West,Consumer,Books & Stationery,Productivity Planner,2,496.31,15.0,Credit Card,1.0,4.5
+ORD-2026-1111,2026-03-22,Mumbai,West,Consumer,Groceries,Roasted Almonds 500g,4,532.12,0.0,,2.0,4.0
+ORD-2026-1324,2026-05-08,Delhi,North,Small Business,Home & Kitchen,Air Fryer 4L,2,5729.5,5.0,UPI,2.0,4.5
+ORD-2026-1333,2026-11-27,Delhi,North,Small Business,Apparel,Denim Jacket,2,2190.07,10.0,Credit Card,2.0,
+ORD-2026-1394,2026-02-11,Mumbai,West,Consumer,Beauty & Personal Care,Moisturizing Cream,1,434.53,15.0,UPI,1.0,4.5
+ORD-2026-1464,2026-04-17,Mumbai,West,Consumer,Electronics,Mechanical Keyboard,1,3810.47,20.0,Cash on Delivery,1.0,4.5
+ORD-2026-1108,2026-11-10,Hyderabad,South,Consumer,Beauty & Personal Care,Hair Dryer,1,1474.13,10.0,Cash on Delivery,6.0,3.5
+ORD-2026-1471,2026-04-08,Chennai,South,Consumer,Electronics,Mechanical Keyboard,2,3838.47,10.0,UPI,2.0,4.5
+ORD-2026-1013,2026-09-03,Mumbai,West,Consumer,Electronics,Mechanical Keyboard,2,3896.66,5.0,UPI,1.0,3.5
+ORD-2026-1273,2026-11-10,Bengaluru,South,Small Business,Electronics,Wireless Earbuds,1,2448.71,15.0,Credit Card,2.0,4.5
+ORD-2026-1048,2026-02-28,Delhi,North,Consumer,Home & Kitchen,Air Fryer 4L,1,5560.03,10.0,UPI,2.0,3.5
+ORD-2026-1204,2026-12-08,Hyderabad,South,Corporate,Apparel,Formal Shirt,1,1233.48,15.0,Net Banking,6.0,3.5
+ORD-2026-1452,2026-04-23,Bengaluru,South,Corporate,Books & Stationery,Hardcover Notebook Pack,1,408.31,10.0,Cash on Delivery,3.0,4.0
+ORD-2026-1120,2026-11-14,Delhi,North,Corporate,Apparel,Formal Shirt,1,1227.14,15.0,Credit Card,3.0,5.0
+ORD-2026-1022,2026-10-24,Delhi,North,Corporate,Beauty & Personal Care,Moisturizing Cream,2,459.73,5.0,UPI,4.0,4.0
+ORD-2026-1403,2026-12-09,Delhi,North,Corporate,Home & Kitchen,LED Desk Lamp,2,1250.16,10.0,Credit Card,3.0,4.5
+ORD-2026-1435,2026-11-17,Mumbai,West,Corporate,Electronics,USB-C Hub,1,1765.68,15.0,Net Banking,2.0,3.5
+ORD-2026-1084,2026-06-23,Pune,West,Consumer,Books & Stationery,Productivity Planner,4,523.12,5.0,UPI,2.0,4.0
+ORD-2026-1131,2026-11-30,Hyderabad,South,Corporate,Electronics,Portable SSD 1TB,3,7833.1,10.0,Net Banking,,4.0
+ORD-2026-1472,2026-08-24,Hyderabad,South,Consumer,Apparel,Denim Jacket,1,2368.95,0.0,Credit Card,3.0,4.0
+ORD-2026-1069,2026-01-10,Hyderabad,South,Consumer,Home & Kitchen,Ceramic Dinner Set,2,2613.76,10.0,Credit Card,3.0,4.5
+ORD-2026-1330,2026-08-27,Mumbai,West,Small Business,Apparel,Running Sneakers,2,2828.25,20.0,Debit Card,1.0,3.5
+ORD-2026-1230,2026-10-20,Mumbai,West,Corporate,Groceries,Roasted Almonds 500g,1,563.08,15.0,Credit Card,2.0,3.5
+ORD-2026-1496,2026-08-18,Delhi,North,Consumer,Apparel,Formal Shirt,1,1177.21,0.0,Credit Card,2.0,4.0
+ORD-2026-1287,2026-07-21,Chennai,South,Consumer,Beauty & Personal Care,Moisturizing Cream,2,447.1,0.0,UPI,2.0,4.0
+ORD-2026-1124,2026-04-27,Delhi,North,Consumer,Electronics,Mechanical Keyboard,1,3756.57,15.0,UPI,2.0,4.0
+ORD-2026-1034,2026-10-02,Pune,West,Small Business,Electronics,Wireless Earbuds,1,2527.58,5.0,Cash on Delivery,2.0,3.5
+ORD-2026-1362,2026-12-12,Delhi,North,Consumer,Books & Stationery,Acrylic Sketch Set,4,609.09,15.0,Cash on Delivery,3.0,4.0
+ORD-2026-1005,2026-07-05,Pune,West,Consumer,Books & Stationery,Hardcover Notebook Pack,5,411.16,5.0,UPI,4.0,4.0
+ORD-2026-1412,2026-08-22,Jaipur,North,Small Business,Apparel,Chino Trousers,3,1678.39,0.0,Credit Card,4.0,3.5
+ORD-2026-1020,2026-12-21,Mumbai,West,Small Business,Electronics,USB-C Hub,1,1644.51,15.0,Net Banking,1.0,4.0
+ORD-2026-1220,2026-02-15,Delhi,North,Corporate,Electronics,27-inch Monitor,2,15654.53,15.0,UPI,2.0,4.0
+ORD-2026-1380,2026-05-05,Delhi,North,Consumer,Electronics,Wireless Earbuds,1,2379.08,0.0,Credit Card,2.0,4.5
+ORD-2026-1068,2026-12-19,Hyderabad,South,Consumer,Groceries,Arabica Coffee Beans,4,598.82,5.0,UPI,2.0,4.5
+ORD-2026-1420,2026-02-20,Jaipur,North,Consumer,Beauty & Personal Care,Vitamin C Serum,1,716.21,10.0,UPI,2.0,4.0
+ORD-2026-1357,2026-08-18,Delhi,North,Corporate,Electronics,Wireless Earbuds,3,2450.78,5.0,Credit Card,2.0,5.0
+ORD-2026-1150,2026-07-15,Jaipur,North,Corporate,Apparel,Chino Trousers,2,1624.99,,Net Banking,3.0,4.5
+ORD-2026-1225,2026-05-10,Bengaluru,South,Consumer,Home & Kitchen,Ceramic Dinner Set,2,2566.94,5.0,Credit Card,4.0,4.0
+ORD-2026-1248,2026-03-12,Bengaluru,South,Small Business,Home & Kitchen,Stainless Steel Flask,1,777.81,0.0,Credit Card,3.0,4.5
+ORD-2026-1469,2026-04-13,Jaipur,North,Consumer,Beauty & Personal Care,Moisturizing Cream,3,444.52,5.0,Credit Card,5.0,4.0
+ORD-2026-1152,2026-12-17,Mumbai,West,Small Business,Electronics,Mechanical Keyboard,1,3781.12,10.0,Credit Card,3.0,4.5
+ORD-2026-1125,2026-06-11,Hyderabad,South,Consumer,Groceries,Roasted Almonds 500g,2,572.59,0.0,UPI,2.0,3.0
+ORD-2026-1318,2026-06-21,Bengaluru,South,Small Business,Apparel,Chino Trousers,1,1597.64,0.0,UPI,1.0,5.0
+ORD-2026-1489,2026-05-15,Delhi,North,Corporate,Home & Kitchen,LED Desk Lamp,2,1262.74,5.0,Net Banking,3.0,5.0
+ORD-2026-1292,2026-04-08,Mumbai,West,Corporate,Groceries,Arabica Coffee Beans,5,569.5,0.0,Debit Card,1.0,3.5
+ORD-2026-1234,2026-11-25,Hyderabad,South,Consumer,Electronics,Smart Watch,1,4783.61,15.0,UPI,4.0,4.5
+ORD-2026-1011,2026-12-11,Delhi,North,Small Business,Books & Stationery,Python Data Handbook,4,663.08,10.0,Credit Card,1.0,4.0
+ORD-2026-1280,2026-09-26,Pune,West,Corporate,Groceries,Roasted Almonds 500g,2,548.59,0.0,Credit Card,2.0,3.0
+ORD-2026-1072,2026-11-21,Jaipur,North,Consumer,Home & Kitchen,Air Fryer 4L,3,5280.08,15.0,Net Banking,4.0,4.0
+ORD-2026-1253,2026-12-02,Jaipur,North,Corporate,Beauty & Personal Care,Vitamin C Serum,3,708.73,15.0,UPI,6.0,3.5
+ORD-2026-1093,2026-09-13,Mumbai,West,Consumer,Electronics,USB-C Hub,2,1758.79,10.0,Debit Card,2.0,3.5
+ORD-2026-1378,2026-12-15,Jaipur,North,Small Business,Apparel,Denim Jacket,1,2304.7,25.0,Net Banking,2.0,3.5
+ORD-2026-1350,2026-10-11,,North,Consumer,Home & Kitchen,LED Desk Lamp,2,1234.13,15.0,Debit Card,4.0,5.0
+ORD-2026-1416,2026-04-20,Delhi,North,Small Business,Apparel,Running Sneakers,2,2939.23,0.0,UPI,2.0,4.0
+ORD-2026-1375,2026-04-26,Bengaluru,South,Consumer,Books & Stationery,Hardcover Notebook Pack,1,397.59,5.0,UPI,2.0,4.5
+ORD-2026-1401,2026-09-09,Mumbai,West,Small Business,Electronics,27-inch Monitor,1,15096.72,5.0,Credit Card,2.0,4.5
+ORD-2026-1193,2026-06-15,Mumbai,West,Consumer,Beauty & Personal Care,Vitamin C Serum,3,706.72,10.0,Debit Card,3.0,5.0
+ORD-2026-1258,2026-10-25,Mumbai,West,Small Business,Electronics,Mechanical Keyboard,3,4030.08,5.0,UPI,1.0,4.0
+ORD-2026-1451,2026-05-24,Bengaluru,South,Small Business,Electronics,USB-C Hub,2,1633.46,5.0,Credit Card,2.0,4.0
+ORD-2026-1340,2026-02-03,Hyderabad,South,Consumer,Books & Stationery,Python Data Handbook,4,650.52,15.0,Cash on Delivery,,4.0
+ORD-2026-1073,2026-01-30,Mumbai,West,Consumer,Apparel,Chino Trousers,3,1529.53,5.0,UPI,2.0,4.0
+ORD-2026-1196,2026-09-24,Jaipur,North,Consumer,Beauty & Personal Care,Sunscreen SPF 50,1,544.46,10.0,UPI,4.0,3.5
+ORD-2026-1344,2026-05-14,Hyderabad,South,Consumer,Electronics,Wireless Earbuds,1,2384.15,5.0,Cash on Delivery,3.0,4.5
+ORD-2026-1138,2026-12-06,,South,Small Business,Beauty & Personal Care,Vitamin C Serum,1,694.04,10.0,UPI,4.0,3.5
+ORD-2026-1261,2026-09-25,Pune,West,Consumer,Groceries,Cold-Pressed Olive Oil,2,927.7,5.0,,3.0,3.0
+ORD-2026-1039,2026-09-29,Jaipur,North,Consumer,Apparel,Running Sneakers,3,3040.07,10.0,Net Banking,2.0,5.0
+ORD-2026-1463,2026-05-12,Bengaluru,South,Consumer,Apparel,Denim Jacket,1,2333.14,0.0,UPI,3.0,4.5
+ORD-2026-1202,2026-05-14,Hyderabad,South,Consumer,Beauty & Personal Care,Sunscreen SPF 50,1,527.52,0.0,UPI,4.0,4.0
+ORD-2026-1496,2026-08-18,Delhi,North,Consumer,Apparel,Formal Shirt,1,1177.21,0.0,Credit Card,2.0,4.0
+ORD-2026-1291,2026-12-14,Chennai,South,Consumer,Beauty & Personal Care,Hair Dryer,1,1446.41,15.0,Credit Card,4.0,4.0
+ORD-2026-1449,2026-08-31,Jaipur,North,Small Business,Electronics,27-inch Monitor,2,14656.11,5.0,Credit Card,4.0,3.5
+ORD-2026-1190,2026-10-28,Mumbai,West,Consumer,Beauty & Personal Care,Sunscreen SPF 50,1,522.74,20.0,UPI,2.0,4.5
+ORD-2026-1252,2026-03-01,Hyderabad,South,Consumer,Electronics,Mechanical Keyboard,1,3923.69,5.0,Credit Card,6.0,3.5
+ORD-2026-1113,2026-07-16,Bengaluru,South,Corporate,Beauty & Personal Care,Vitamin C Serum,2,733.39,20.0,Credit Card,1.0,4.5
+ORD-2026-1438,2026-01-30,Delhi,North,Consumer,Home & Kitchen,LED Desk Lamp,2,1343.43,15.0,UPI,1.0,5.0
+ORD-2026-1184,2026-01-21,Jaipur,North,Corporate,Electronics,Bluetooth Speaker,1,3322.09,0.0,Net Banking,3.0,4.0
+ORD-2026-1153,2026-10-26,Delhi,North,Consumer,Electronics,Wireless Earbuds,1,2442.38,10.0,UPI,,4.0
+ORD-2026-1313,2026-03-20,Kolkata,East,Consumer,Groceries,Cold-Pressed Olive Oil,4,862.89,0.0,Debit Card,5.0,5.0
+ORD-2026-1326,2026-05-09,Mumbai,West,Consumer,Beauty & Personal Care,Hair Dryer,2,1434.81,5.0,UPI,,3.5
+ORD-2026-1192,2026-10-05,Hyderabad,South,Small Business,Home & Kitchen,Stainless Steel Flask,3,783.04,15.0,Credit Card,3.0,4.5
+ORD-2026-1045,2026-10-02,Delhi,North,Corporate,Groceries,Roasted Almonds 500g,1,555.12,5.0,Debit Card,1.0,4.0
+ORD-2026-1445,2026-01-05,Kolkata,East,Corporate,Beauty & Personal Care,Hair Dryer,3,1503.19,5.0,UPI,4.0,3.5
+ORD-2026-1276,2026-11-16,Pune,West,Consumer,Beauty & Personal Care,Vitamin C Serum,3,728.3,5.0,UPI,2.0,5.0
+ORD-2026-1007,2026-10-21,Hyderabad,South,Corporate,Beauty & Personal Care,Sunscreen SPF 50,2,551.94,15.0,Credit Card,2.0,4.0
+ORD-2026-1251,2026-12-15,Bengaluru,South,Corporate,Home & Kitchen,Stainless Steel Flask,3,792.59,5.0,UPI,1.0,3.5
+ORD-2026-1312,2026-10-26,Delhi,North,Consumer,Apparel,Cotton Kurta Set,1,1473.7,15.0,UPI,1.0,4.0
+ORD-2026-1076,2026-04-28,Pune,West,Consumer,Apparel,Chino Trousers,2,1667.82,0.0,UPI,4.0,4.0
+ORD-2026-1001,2026-11-20,Jaipur,North,Corporate,Electronics,27-inch Monitor,1,15712.39,20.0,Net Banking,2.0,3.5
+ORD-2026-1429,2026-09-06,Mumbai,West,Consumer,Beauty & Personal Care,Sunscreen SPF 50,1,566.0,5.0,UPI,2.0,4.5
+ORD-2026-1392,2026-07-16,Chennai,South,Consumer,Groceries,Cold-Pressed Olive Oil,2,872.69,10.0,Credit Card,5.0,4.0
+ORD-2026-1384,2026-05-12,Hyderabad,South,Corporate,Beauty & Personal Care,Moisturizing Cream,3,469.61,,Cash on Delivery,4.0,3.0
+ORD-2026-1433,2026-12-21,Chennai,South,Consumer,Home & Kitchen,LED Desk Lamp,1,1343.2,5.0,UPI,2.0,4.0
+ORD-2026-1069,2026-01-10,Hyderabad,South,Consumer,Home & Kitchen,Ceramic Dinner Set,2,2613.76,10.0,Credit Card,3.0,4.5
+ORD-2026-1487,2026-04-16,Hyderabad,South,Consumer,Home & Kitchen,Air Fryer 4L,3,5346.07,,UPI,3.0,4.5
+ORD-2026-1168,2026-11-05,Pune,West,Consumer,Groceries,Roasted Almonds 500g,5,550.51,15.0,Debit Card,4.0,4.0
+ORD-2026-1367,2026-09-27,Hyderabad,South,Consumer,Apparel,Cotton Kurta Set,2,1542.57,15.0,UPI,4.0,4.5
+ORD-2026-1346,2026-12-01,Jaipur,North,Consumer,Books & Stationery,Productivity Planner,1,474.39,10.0,Debit Card,5.0,3.0
+ORD-2026-1399,2026-12-20,Bengaluru,South,Consumer,Apparel,Denim Jacket,3,2238.7,5.0,UPI,2.0,3.5
+ORD-2026-1186,2026-04-22,Delhi,North,Consumer,Beauty & Personal Care,Hair Dryer,1,1572.98,20.0,Credit Card,2.0,3.0
+ORD-2026-1349,2026-10-25,Bengaluru,South,Consumer,Electronics,Bluetooth Speaker,1,3416.43,15.0,UPI,3.0,3.5
+ORD-2026-1212,2026-05-09,Mumbai,West,Consumer,Apparel,Cotton Kurta Set,1,1428.97,0.0,UPI,2.0,
+ORD-2026-1375,2026-04-26,Bengaluru,South,Consumer,Books & Stationery,Hardcover Notebook Pack,1,397.59,5.0,UPI,2.0,4.5
+ORD-2026-1197,2026-10-06,Bengaluru,South,Consumer,Apparel,Cotton Kurta Set,3,1569.37,15.0,UPI,1.0,3.5
+ORD-2026-1176,2026-06-30,Mumbai,West,Small Business,Groceries,Roasted Almonds 500g,3,572.16,5.0,UPI,1.0,5.0
